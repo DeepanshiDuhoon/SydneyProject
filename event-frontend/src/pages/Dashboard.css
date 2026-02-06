@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+  background: #f4f6f8;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background: #111827;
+  color: #fff;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: #1f2937;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  background: #fff;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar input {
+  width: 300px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Content */
+.content {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Table */
+.table-box {
+  flex: 2;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f9fafb;
+  cursor: pointer;
+}
+
+/* Preview */
+.preview {
+  flex: 1;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Status Badges */
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.badge.new {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge.updated {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge.imported {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Buttons */
+.import-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.import-btn:hover {
+  background: #1d4ed8;
+}
